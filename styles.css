@@ -12,3 +12,7 @@ nav {
 h1 {
     color: #00FF00;
 }
+
+.btn-group{
+    background-color: gray;
+}
